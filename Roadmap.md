@@ -2,15 +2,6 @@ This is the official development roadmap for DRUD ddev UI.
 
 ## Planned Releases
 
-### [v0.0](https://github.com/drud/ddev-ui/milestone/1) (Hello World)
-
-The intention of this milestone is to have an official starting point of the ddev UI code base (React + Electron) as well as a manner to build, install, and test. This technically doesn't deliver any end-user value but is a necessary set of requirements for the MVP. Areas of focus here are as follows:
-
-* React + Electron Base
-* Build tools
-* Testing tools
-* Hello World on all OSs
-
 ### [v0.1](https://github.com/drud/ddev-ui/milestone/2) (MVP)
 
 The intention of this milestone is to provide the basic functionality of adding, viewing, and toggling between apps. Areas of focus here are as follows:
@@ -103,3 +94,7 @@ These are items that are out of scope from 1.0, but likely to make it in on the 
 ### [v1.2.0](https://github.com/drud/ddev-ui/milestone/13) (Wishlist: Long-term)
 
 These are items that are out of scope from v1.0 but are much more speculative in nature because there are many unknowns, it could take a lot of effort, or it's unclear if this fits within the goals of our project and its end-users.
+
+## Previous Releases
+
+* [v0.0](https://github.com/drud/ddev-ui/milestone/1) (Hello World)
