@@ -20,7 +20,17 @@ The intention of this milestone is to provide more control over the typical task
 * Access ddev describe information
 * Open site in new browser window
 
-### [v0.3](https://github.com/drud/ddev-ui/milestone/4) (3rd Party Hosting)
+### [v0.3](https://github.com/drud/ddev-ui/milestone/4) (Style Guide and Designs)
+
+The intention of this milestone is to change, disseminate, and practice our new workflow around design related asset creation, review, approval, and usage. We've moved towards the use of a global ddev style guide but these efforts are currently at different levels of completion and out of sync. By the end of this milestone, we intend to have the following issues addressed:
+
+* Sync existing components between codebase and style guide.
+* Inventory of all remaining design asset needs.
+* Generate wireframe and design assets for missing components.
+* Establish a RACI matrix for design related requests.
+* Document and review design related requests with the team.
+
+### [v0.4](https://github.com/drud/ddev-ui/milestone/4) (3rd Party Hosting)
 
 The intention of this milestone is to add apps directly from a supported 3rd party integration and begin importing databases and files. Areas of focus here are as follows:
 
@@ -30,7 +40,7 @@ The intention of this milestone is to add apps directly from a supported 3rd par
 * Create a local app from 3rd party provider.
 * Import database and/or files from a specific environment.
 
-### [v0.4](https://github.com/drud/ddev-ui/milestone/5) (Workflow)
+### [v0.5](https://github.com/drud/ddev-ui/milestone/5) (Workflow)
 
 The intention here is to make it easier for developers to save/restore from a local backup as well as create a cloned copy. Areas of focus here are as follows:
 
@@ -39,7 +49,7 @@ The intention here is to make it easier for developers to save/restore from a lo
 * Restore from backup w/select drop down.
 * Clone current app
 
-### [v0.5](https://github.com/drud/ddev-ui/milestone/6) (Notifications)
+### [v0.6](https://github.com/drud/ddev-ui/milestone/6) (Notifications)
 
 The intention of this milestone is to allow end-users to receive notifications when long standing tasks (downloads, imports, etc) are complete. Areas of focus here are as follows:
 
@@ -47,14 +57,14 @@ The intention of this milestone is to allow end-users to receive notifications w
 * User preference granularity on the types of alerts received.
 * Alerts for process completion
 
-### [v0.6](https://github.com/drud/ddev-ui/milestone/7) (App Search)
+### [v0.7](https://github.com/drud/ddev-ui/milestone/7) (App Search)
 
 The intention of this milestone is to help users manage multiple apps (dozens or more) by providing the ability to search, sort, and filter the app dashboard. Areas of focus here are as follows:
 
 * Filter by app name, app type
 * Sort apps by last updated, creation date, or name
 
-### [v0.7](https://github.com/drud/ddev-ui/milestone/8) (Hooks and Containers)
+### [v0.8](https://github.com/drud/ddev-ui/milestone/8) (Hooks and Containers)
 
 The intention of this milestone is to help surface more advanced features and functionality, including the ability to view configurations related to services and pre/post hooks as well as pull from a library of pre-existing solutions for each. Areas of focus here are as follows:
 
@@ -63,7 +73,7 @@ The intention of this milestone is to help surface more advanced features and fu
 * View/edit hooks configuration
 * View/edit container configuration
 
-### [v0.8](https://github.com/drud/ddev-ui/milestone/9) (Support)
+### [v0.9](https://github.com/drud/ddev-ui/milestone/9) (Support)
 
 The intention of this milestone is to ensure the application is providing proper instructions, helper text, and access to additional resources if/when they are blocked. Areas of focus here are as follows:
 
@@ -73,7 +83,7 @@ The intention of this milestone is to ensure the application is providing proper
 * Send crash report
 * Contact Us
 
-### [v0.9](https://github.com/drud/ddev-ui/milestone/10) (Performance, Security, & Bugs)
+### [v0.10.0](https://github.com/drud/ddev-ui/milestone/10) (Performance, Security, & Bugs)
 
 While we plan on addressing these themes along the way, it's important that we have a 1st class focus on this as we end the first leg of the roadmap. Areas of focus here are as follows:
 
@@ -81,7 +91,7 @@ While we plan on addressing these themes along the way, it's important that we h
 * Bug list review and prioritization.
 * End-user feedback review and ticket generation.
 
-### [v1.0](https://github.com/drud/ddev-ui/milestone/11) (Official Release)
+### [v1.0.0](https://github.com/drud/ddev-ui/milestone/11) (Official Release)
 
 The intention of this release is to ensure we finalize all the non-development related items that are necessary to support our project, including landing pages, tutorials, branding, etc.
 
