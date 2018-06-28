@@ -32,13 +32,13 @@ The intention of this milestone is to provide a solid application for users to d
 * Bundle DDEV or merge repos?
 * Building and signing tool updates
 
-### [v0.4.1alpha](https://github.com/drud/ddev-ui/milestone/15) (Alpha Release)
+### [v0.4.1alpha](https://github.com/drud/ddev-ui/milestone/15) (Alpha Release - TBD)
 
 The intention of this milestone is to provide a demo for user to provide feedback. Areas of focus here are as follows:
 
 * Package and sign applications
 * Release created and tagged, documented
-* Distrubtion
+* Distribution
 * Landing pages, tutorials, branding, etc
 * Alpha Support channel created?
 * User Tests?
