@@ -2,24 +2,6 @@ This is the official development roadmap for DRUD ddev UI.
 
 ## Planned Releases
 
-### [v0.1.0](https://github.com/drud/ddev-ui/milestone/2) (MVP)
-
-The intention of this milestone is to provide the basic functionality of adding, viewing, and toggling between apps. Areas of focus here are as follows:
-
-* Browse all active apps.
-* Start, stop, and restart apps.
-* Add an app from a starting distribution
-
-### [v0.2.0](https://github.com/drud/ddev-ui/milestone/3) (Basic App Management)
-
-The intention of this milestone is to provide more control over the typical tasks when adding, modifying, or removing applications from ddev. Areas of focus here are as follows:
-
-* Add an app from a local repo.
-* Remove app
-* Remove app and data
-* Access ddev describe information
-* Open site in new browser window
-
 ### [v0.3.0](https://github.com/drud/ddev-ui/milestone/14) (Style Guide and Designs)
 
 The intention of this milestone is to change, disseminate, and practice our new workflow around design related asset creation, review, approval, and usage. We've moved towards the use of a global ddev style guide but these efforts are currently at different levels of completion and out of sync. By the end of this milestone, we intend to have the following issues addressed:
@@ -139,3 +121,5 @@ These are items that are out of scope from v1.0 but are much more speculative in
 ## Previous Releases
 
 * [v0.0](https://github.com/drud/ddev-ui/milestone/1) (Hello World)
+* [v0.1.0](https://github.com/drud/ddev-ui/milestone/2) (MVP)
+* [v0.2.0](https://github.com/drud/ddev-ui/milestone/3) (Basic App Management)
