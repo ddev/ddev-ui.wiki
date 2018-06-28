@@ -16,6 +16,7 @@ The intention of this milestone is to change, disseminate, and practice our new 
 The intention of this milestone is to provide a solid application for users to begin using. Areas of focus here are as follows:
 
 * Basic error reporting / displaying
+* Use `ddev version -j` vs scraping results
 * Use `ddev list -j --continuous`
 * Better config detection
 * SUDO isolation and review
