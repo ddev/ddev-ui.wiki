@@ -3,34 +3,29 @@ This is the official development roadmap for DRUD ddev UI.
 ## Planned Releases
 
 ### [v0.3.0](https://github.com/drud/ddev-ui/milestone/14) (Style Guide and Designs)
-
-The intention of this milestone is to change, disseminate, and practice our new workflow around design related asset creation, review, approval, and usage. We've moved towards the use of a global ddev style guide but these efforts are currently at different levels of completion and out of sync. By the end of this milestone, we intend to have the following issues addressed:
+The intention of this milestone is to change, disseminate, and practice our new workflow around design related asset creation, review, approval, and usage. Additionally, we have a new designs that needs to be converted to a style guide and applied along with other layout changes. By the end of this milestone, we intend to have an ability to begin a controlled demo after having completed the following:
 
 * Inventory of all remaining design asset needs.
-* Recreate Jed's design assets in Sketch
-* Key Screens / Componenets identified and design finalized/prototyped (fonts,logos, colors, spacing)
-* Sync existing components between codebase and style guide
-* Document and review design related requests with the team
+* Recreate design assets in Sketch, then iterate to improve (fonts, logos, colors, spacing, layout, etc)
 * Convert/ Create React components built out and reskinned
 * Site / App renamed to project
 * Drupal 6 and Backdrop Support
 
-### [v0.4.0](https://github.com/drud/ddev-ui/milestone/4) (Stability / Demobility)
+### [v0.4.0](https://github.com/drud/ddev-ui/milestone/4) (Stability)
 
-The intention of this milestone is to provide a solid application for users to demo. Areas of focus here are as follows:
+The intention of this milestone is to provide a solid application for users to begin using. Areas of focus here are as follows:
 
-* Package security updates
 * Basic error reporting / displaying
 * Use `ddev list -j --continuous`
 * Better config detection
-* Integration Testing Strategy
 * SUDO isolation and review
 * Create new site warning when ddev returns a warning
 * NPM build warnings
 * Review Licensing
 * Config settings for the app (ddev path #66)
-* Bundle DDEV or merge repos?
+* Decision on whether code repositories should be merged.
 * Building and signing tool updates
+* Integration Testing Strategy (Not Implementation)
 
 ### [v0.4.1alpha](https://github.com/drud/ddev-ui/milestone/15) (Alpha Release - TBD)
 
@@ -40,8 +35,6 @@ The intention of this milestone is to provide a demo for user to provide feedbac
 * Release created and tagged, documented
 * Distribution
 * Landing pages, tutorials, branding, etc
-* Alpha Support channel created?
-* User Tests?
 
 ### [v0.5.0](https://github.com/drud/ddev-ui/milestone/5) (Workflow Improvements)
 
