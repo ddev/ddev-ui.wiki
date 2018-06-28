@@ -24,23 +24,44 @@ The intention of this milestone is to provide more control over the typical task
 
 The intention of this milestone is to change, disseminate, and practice our new workflow around design related asset creation, review, approval, and usage. We've moved towards the use of a global ddev style guide but these efforts are currently at different levels of completion and out of sync. By the end of this milestone, we intend to have the following issues addressed:
 
-* Sync existing components between codebase and style guide.
 * Inventory of all remaining design asset needs.
-* Generate wireframe and design assets for missing components.
-* Establish a RACI matrix for design related requests.
-* Document and review design related requests with the team.
+* Recreate Jed's design assets in Sketch
+* Key Screens / Componenets identified and design finalized/prototyped (fonts,logos, colors, spacing)
+* Sync existing components between codebase and style guide
+* Document and review design related requests with the team
+* Convert/ Create React components built out and reskinned
+* Site / App renamed to project
+* Drupal 6 and Backdrop Support
 
-### [v0.4.0](https://github.com/drud/ddev-ui/milestone/4) (3rd Party Hosting)
+### [v0.4.0](https://github.com/drud/ddev-ui/milestone/4) (Stability / Demobility)
 
-The intention of this milestone is to add apps directly from a supported 3rd party integration and begin importing databases and files. Areas of focus here are as follows:
+The intention of this milestone is to provide a solid application for users to demo. Areas of focus here are as follows:
 
-* User preferences
-* Authenticate against 3rd party provider.
-* View list of available apps.
-* Create a local app from 3rd party provider.
-* Import database and/or files from a specific environment.
+* Package security updates
+* Basic error reporting / displaying
+* Use `ddev list -j --continuous`
+* Better config detection
+* Integration Testing Strategy
+* SUDO isolation and review
+* Create new site warning when ddev returns a warning
+* NPM build warnings
+* Review Licensing
+* Config settings for the app (ddev path #66)
+* Bundle DDEV or merge repos?
+* Building and signing tool updates
 
-### [v0.5.0](https://github.com/drud/ddev-ui/milestone/5) (Workflow)
+### [v0.4.1alpha](https://github.com/drud/ddev-ui/milestone/15) (Alpha Release)
+
+The intention of this milestone is to provide a demo for user to provide feedback. Areas of focus here are as follows:
+
+* Package and sign applications
+* Release created and tagged, documented
+* Distrubtion
+* Landing pages, tutorials, branding, etc
+* Alpha Support channel created?
+* User Tests?
+
+### [v0.5.0](https://github.com/drud/ddev-ui/milestone/5) (Workflow Improvements)
 
 The intention here is to make it easier for developers to save/restore from a local backup as well as create a cloned copy. Areas of focus here are as follows:
 
@@ -100,6 +121,16 @@ The intention of this release is to ensure we finalize all the non-development r
 ### [v1.1.0](https://github.com/drud/ddev-ui/milestone/12) (Wishlist: Short-term)
 
 These are items that are out of scope from 1.0, but likely to make it in on the longer roadmap.
+
+#### (3rd Party Hosting)
+The intention of this milestone is to add apps directly from a supported 3rd party integration and begin importing databases and files. Areas of focus here are as follows:
+
+* User preferences
+* Authenticate against 3rd party provider.
+* View list of available apps.
+* Create a local app from 3rd party provider.
+* Import database and/or files from a specific environment.
+
 
 ### [v1.2.0](https://github.com/drud/ddev-ui/milestone/13) (Wishlist: Long-term)
 
