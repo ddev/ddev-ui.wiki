@@ -7,14 +7,14 @@ The intention of this milestone is to change, disseminate, and practice our new 
 
 * Inventory of all remaining design asset needs.
 * Recreate design assets in Sketch, then iterate to improve (fonts, logos, colors, spacing, layout, etc)
-* Convert/ Create React components built out and reskinned
 * Site / App renamed to project
-* Drupal 6 and Backdrop Support
 
 ### [v0.4.0](https://github.com/drud/ddev-ui/milestone/4) (Stability)
 
 The intention of this milestone is to provide a solid application for users to begin using. Areas of focus here are as follows:
 
+* Convert/ Create React components built out and reskinned
+* Drupal 6 and Backdrop Support
 * Basic error reporting / displaying
 * Use `ddev version -j` vs scraping results
 * Use `ddev list -j --continuous`
