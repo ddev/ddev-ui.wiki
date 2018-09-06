@@ -117,4 +117,5 @@ These are items that are out of scope from v1.0 but are much more speculative in
 * [v0.0](https://github.com/drud/ddev-ui/milestone/1) (Hello World)
 * [v0.1.0](https://github.com/drud/ddev-ui/milestone/2) (MVP)
 * [v0.2.0](https://github.com/drud/ddev-ui/milestone/3) (Basic App Management)
+* [v0.3.0]https://github.com/drud/ddev-ui/milestone/14?closed=1) (Style Guide and Designs)
 * [v0.4.1-alpha](https://github.com/drud/ddev-ui/milestone/16?closed=1) (initial public alpha release)
