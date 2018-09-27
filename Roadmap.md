@@ -1,7 +1,4 @@
-### [v0.5.0](https://github.com/drud/ddev-ui/milestone/5) (Workflow Improvements)
-
-
-### (Workflow Improvements)
+### Workflow Improvements
 
 The intention here is to make it easier for developers to save/restore from a local backup as well as create a cloned copy. Areas of focus here are as follows:
 
@@ -10,7 +7,7 @@ The intention here is to make it easier for developers to save/restore from a lo
 * Restore from backup w/select drop down.
 * Clone current app
 
-### (Notifications)
+### Notifications
 
 The intention of this milestone is to allow end-users to receive notifications when long standing tasks (downloads, imports, etc) are complete. Areas of focus here are as follows:
 
@@ -18,14 +15,14 @@ The intention of this milestone is to allow end-users to receive notifications w
 * User preference granularity on the types of alerts received.
 * Alerts for process completion
 
-### (App Search)
+### App Search
 
 The intention of this milestone is to help users manage multiple apps (dozens or more) by providing the ability to search, sort, and filter the app dashboard. Areas of focus here are as follows:
 
 * Filter by app name, app type
 * Sort apps by last updated, creation date, or name
 
-### (Hooks and Containers)
+### Hooks and Containers
 
 The intention of this milestone is to help surface more advanced features and functionality, including the ability to view configurations related to services and pre/post hooks as well as pull from a library of pre-existing solutions for each. Areas of focus here are as follows:
 
@@ -34,7 +31,7 @@ The intention of this milestone is to help surface more advanced features and fu
 * View/edit hooks configuration
 * View/edit container configuration
 
-### (Support)
+### Support
 
 The intention of this milestone is to ensure the application is providing proper instructions, helper text, and access to additional resources if/when they are blocked. Areas of focus here are as follows:
 
@@ -44,7 +41,7 @@ The intention of this milestone is to ensure the application is providing proper
 * Send crash report
 * Contact Us
 
-### (Performance, Security, & Bugs)
+### Performance, Security, & Bugs
 
 While we plan on addressing these themes along the way, it's important that we have a 1st class focus on this as we end the first leg of the roadmap. Areas of focus here are as follows:
 
@@ -52,17 +49,17 @@ While we plan on addressing these themes along the way, it's important that we h
 * Bug list review and prioritization.
 * End-user feedback review and ticket generation.
 
-### (Official Release)
+### v1.0 Official Release
 
 The intention of this release is to ensure we finalize all the non-development related items that are necessary to support our project, including landing pages, tutorials, branding, etc.
 
 ## Future Releases
 
-### (Wishlist: Short-term)
+### Wishlist: Short-term
 
 These are items that are out of scope from 1.0, but likely to make it in on the longer roadmap.
 
-#### (3rd Party Hosting)
+#### 3rd Party Hosting
 The intention of this milestone is to add apps directly from a supported 3rd party integration and begin importing databases and files. Areas of focus here are as follows:
 
 * User preferences
@@ -72,7 +69,7 @@ The intention of this milestone is to add apps directly from a supported 3rd par
 * Import database and/or files from a specific environment.
 
 
-### (Wishlist: Long-term)
+### Wishlist: Long-term
 
 These are items that are out of scope from v1.0 but are much more speculative in nature because there are many unknowns, it could take a lot of effort, or it's unclear if this fits within the goals of our project and its end-users.
 
